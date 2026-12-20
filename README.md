@@ -1,21 +1,3 @@
-# ⚓ Captain's Treasure Ledger
-
-An automated financial management system, dividend distribution engine, and immutable treasury audit platform tailored to pirate economics.
-
----
-
-## 🏴‍☠️ Project Overview
-
-**Captain's Treasure Ledger** serves as the authoritative source of truth for maritime treasure expeditions. Built with high precision, it ensures absolute financial transparency, eliminates floating-point rounding errors, protects against fraud via an append-only immutable audit ledger, and enables fair, deterministic dividend sharing for pirate crews.
-
-### Key Capabilities
-- **Exact Integer Financial Precision:** All monetary amounts are recorded in **integer minor units (paise)** where $₹1.00 = 100\text{ paise}$. Zero floating-point math anywhere in canonical accounting.
-- **Proportional Integer Dividend Engine:** Ranks are configured with integer share units ($100\text{ units} = 1.0\times\text{ share}$, $200 = 2.0\times$, $50 = 0.5\times$). Payouts strictly guarantee that $\sum \text{payouts} = \text{Distributable Profit}$ with deterministic remainder tie-breaking (no lost paise).
-- **Append-Only Immutable Ledger:** `TransactionLog` is strictly append-only. Historical transactions are never mutated or deleted; corrections are handled via explicit `REVERSAL` or `CORRECTION` postings.
-- **Historical Snapshot Preservation:** Finalized payouts record historical `share_weight_units_used` snapshots, ensuring future crew promotions or rank changes do not distort historical records.
-- **Treasury Analytics & KPIs:** High-performance analytics computing margins, expense distributions in basis points ($10000\text{ bps} = 100.00\%$), voyage profitability rankings, and lifetime crew earnings.
-- **Exportable Voyage Manifests:** One-click read-only JSON & CSV manifest exports with built-in spreadsheet formula injection defense (`=`, `+`, `-`, `@` sanitization).
-- **Hardened Security & CORS:** Configurable CORS origins, server-side role-based authorization (`admin`, `captain`, `crew`), and safe error handling.
 
 ---
 
@@ -227,5 +209,6 @@ python -m pytest
 ## 📜 License & Compliance
 
 Built for transparency, accountability, and fair treasure distribution. All rights reserved by the Captain's Treasury Fleet.
-P r o j e c t   m a i n t e n a n c e   u p d a t e  
+P r o j e c t   m a i n t e n a n c e   u p d a t e 
+ 
  
